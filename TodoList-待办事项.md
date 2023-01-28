@@ -7,3 +7,4 @@
 - 生成 Sourcemaps
 - 开发 Sentry 插件
 - 开发类 CodePush 可视化界面进行 Bundle 管理
+- Bundle 更新加密
